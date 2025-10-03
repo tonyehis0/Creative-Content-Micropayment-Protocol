@@ -263,7 +263,6 @@
         (ok true)
     )
 )
-
 ;; Update content price
 (define-public (update-content-price (content-id uint) (new-price uint))
     (let
