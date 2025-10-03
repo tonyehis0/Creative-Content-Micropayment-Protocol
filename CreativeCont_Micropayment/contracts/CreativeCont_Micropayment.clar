@@ -122,7 +122,6 @@
 )
 
 ;; Public functions
-
 ;; Register as a creator
 (define-public (register-creator (username (string-ascii 50)))
     (let
