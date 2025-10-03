@@ -249,7 +249,6 @@
         (ok true)
     )
 )
-
 ;; Toggle content active status
 (define-public (toggle-content-status (content-id uint))
     (let
