@@ -141,7 +141,6 @@
         (ok true)
     )
 )
-
 ;; Update creator profile
 (define-public (update-creator-username (new-username (string-ascii 50)))
     (let
