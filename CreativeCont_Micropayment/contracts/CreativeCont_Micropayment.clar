@@ -354,7 +354,6 @@
         (ok true)
     )
 )
-
 ;; Get content by creator
 (define-read-only (get-creator-content-count (creator principal))
     (match (map-get? creators creator)
