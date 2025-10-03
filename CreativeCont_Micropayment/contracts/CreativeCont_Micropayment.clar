@@ -201,7 +201,6 @@
         (ok content-id)
     )
 )
-
 ;; Pay for content access
 (define-public (pay-for-content (content-id uint))
     (let
