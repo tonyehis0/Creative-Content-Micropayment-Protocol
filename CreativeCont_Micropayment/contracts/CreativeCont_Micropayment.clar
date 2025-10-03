@@ -278,7 +278,6 @@
         (ok true)
     )
 )
-
 ;; Update content details
 (define-public (update-content-details 
     (content-id uint) 
