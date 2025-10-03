@@ -298,7 +298,6 @@
         (ok true)
     )
 )
-
 ;; Tip a creator (additional payment beyond content price)
 (define-public (tip-creator (creator principal) (amount uint))
     (let
