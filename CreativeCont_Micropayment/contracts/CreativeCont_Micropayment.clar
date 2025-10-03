@@ -154,7 +154,6 @@
         (ok true)
     )
 )
-
 ;; Toggle creator active status
 (define-public (toggle-creator-status)
     (let
