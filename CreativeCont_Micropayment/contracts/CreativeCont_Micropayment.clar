@@ -167,7 +167,6 @@
         (ok true)
     )
 )
-
 ;; Create content
 (define-public (create-content 
     (title (string-utf8 200))
